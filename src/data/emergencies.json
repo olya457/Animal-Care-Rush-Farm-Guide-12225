@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Breathing Problems",
+    "description": "Breathing difficulties can occur for many reasons, including respiratory disease, airway obstruction, overheating, injury, or exposure to harmful environmental conditions. Severe respiratory distress is an emergency.",
+    "urgency": "High — Immediate Veterinary Attention for Severe Symptoms",
+    "signs": [
+      "Rapid or visibly labored breathing.",
+      "Open-mouth breathing when abnormal for the species.",
+      "Extended neck or unusual breathing posture.",
+      "Repeated coughing with breathing difficulty.",
+      "Blue, gray, or unusually pale visible mucous membranes.",
+      "Severe weakness or collapse."
+    ],
+    "steps": [
+      {
+        "title": "Observe Breathing",
+        "body": "Watch the animal from a safe distance. Look for unusual breathing effort, posture, sounds, or reduced responsiveness."
+      },
+      {
+        "title": "Contact a Veterinarian",
+        "body": "Seek immediate veterinary assistance if breathing is difficult, noisy, or accompanied by weakness or collapse."
+      },
+      {
+        "title": "Reduce Environmental Stress",
+        "body": "If it can be done safely without forcing the animal to move, reduce crowding, excessive heat, dust, smoke, or other obvious environmental irritants."
+      },
+      {
+        "title": "Minimize Handling",
+        "body": "Avoid unnecessary restraint, chasing, or stressful movement. Keep the animal in a safe position that allows it to breathe as comfortably as possible."
+      },
+      {
+        "title": "Follow Veterinary Instructions",
+        "body": "Describe the symptoms, animal species, approximate onset, and environmental conditions to the veterinarian."
+      }
+    ],
+    "avoid": "Do not force food or water into an animal experiencing breathing difficulty. Do not administer unprescribed medication. Do not attempt invasive airway procedures. Do not delay veterinary assistance while waiting for symptoms to improve."
+  },
+  {
+    "name": "Cuts & Wounds",
+    "description": "Farm animals may experience cuts, abrasions, punctures, or other injuries from fencing, equipment, sharp objects, or interactions with other animals.",
+    "urgency": "Depends on Injury Severity",
+    "signs": [
+      "Heavy or persistent bleeding.",
+      "Deep or widely open wounds.",
+      "Puncture wounds.",
+      "Exposed underlying tissue.",
+      "Significant swelling.",
+      "Severe pain or difficulty moving.",
+      "Wounds near the eye, joints, chest, or abdomen."
+    ],
+    "steps": [
+      {
+        "title": "Assess the Situation",
+        "body": "Observe the injury and the animal's behavior without putting yourself at risk. Frightened or injured animals may react unpredictably."
+      },
+      {
+        "title": "Contact a Veterinarian",
+        "body": "Seek immediate assistance for severe bleeding, deep wounds, punctures, or injuries involving sensitive body areas."
+      },
+      {
+        "title": "Protect Yourself",
+        "body": "Use disposable gloves if available. Avoid direct contact with blood or contaminated materials."
+      },
+      {
+        "title": "Prevent Additional Injury",
+        "body": "Keep the animal away from obvious hazards if this can be done safely. Avoid unnecessary movement or handling."
+      },
+      {
+        "title": "Follow Professional Guidance",
+        "body": "For accessible external bleeding, a veterinarian may advise gentle direct pressure using clean gauze or a clean cloth, provided the animal can be handled safely. Follow their instructions regarding wound protection and further care."
+      }
+    ],
+    "avoid": "Do not remove deeply embedded objects. Do not apply unverified chemicals or household remedies. Do not attempt to close a deep wound yourself. Do not use a tourniquet unless specifically directed by a veterinarian. Do not ignore persistent bleeding or serious injuries."
+  },
+  {
+    "name": "Heat & Cold Stress",
+    "description": "Farm animals can experience dangerous heat or cold stress when environmental conditions exceed their ability to maintain a safe body temperature. Risk varies by species, age, coat, housing, hydration, and health.",
+    "urgency": "Urgent for severe heat or cold stress",
+    "signs": [
+      "Excessive panting or abnormal breathing.",
+      "Unusual weakness or reduced activity.",
+      "Excessive salivation in some species.",
+      "Difficulty standing.",
+      "Collapse.",
+      "Marked changes in behavior."
+    ],
+    "steps": [
+      {
+        "title": "Recognize Warning Signs",
+        "body": "Observe breathing, posture, movement, and responsiveness."
+      },
+      {
+        "title": "Contact a Veterinarian",
+        "body": "Severe heat stress, collapse, or significant breathing difficulty requires immediate veterinary assistance."
+      },
+      {
+        "title": "Provide a Cooler Environment",
+        "body": "If safe, improve access to shade, ventilation, and a cooler resting area without causing additional exertion."
+      },
+      {
+        "title": "Make Water Accessible",
+        "body": "Provide access to clean drinking water for animals that are alert and able to drink normally. Do not force water into the mouth."
+      },
+      {
+        "title": "Follow Species-Specific Cooling Advice",
+        "body": "Ask the veterinarian about appropriate cooling methods. Cooling strategies differ between species, and some methods may be unsuitable."
+      },
+      {
+        "title": "Identify Exposure",
+        "body": "Check whether the animal has been exposed to cold temperatures, wind, moisture, or inadequate shelter."
+      },
+      {
+        "title": "Contact a Veterinarian",
+        "body": "Seek urgent assistance for severe weakness, collapse, or suspected hypothermia."
+      },
+      {
+        "title": "Provide Protection",
+        "body": "If safe, reduce exposure to wind, moisture, and further chilling."
+      },
+      {
+        "title": "Avoid Rapid or Extreme Heating",
+        "body": "Do not apply very hot water, heating devices directly to the skin, or uncontrolled heat sources."
+      },
+      {
+        "title": "Follow Veterinary Guidance",
+        "body": "Appropriate warming and supportive care depend on the species and condition of the animal."
+      }
+    ],
+    "avoid": "Do not force a severely weak animal to walk. Do not force food or water. Do not apply extreme heat or cold. Do not assume that all species tolerate the same environmental temperatures."
+  },
+  {
+    "name": "Limping & Injuries",
+    "description": "Limping, stiffness, swelling, or reluctance to move may be associated with hoof problems, joint injuries, soft tissue damage, fractures, or other painful conditions.",
+    "urgency": "Veterinary Assessment Recommended; Urgent for Severe Signs",
+    "signs": [
+      "Inability to bear weight.",
+      "Sudden severe lameness.",
+      "Visible limb deformity.",
+      "Significant swelling.",
+      "Open wounds.",
+      "Severe pain.",
+      "Inability to stand."
+    ],
+    "steps": [
+      {
+        "title": "Observe Movement",
+        "body": "Watch the animal without forcing it to walk. Identify whether it avoids using a particular leg."
+      },
+      {
+        "title": "Check for Obvious Hazards",
+        "body": "Look for damaged flooring, sharp objects, or unsafe equipment without placing yourself in danger."
+      },
+      {
+        "title": "Contact a Veterinarian",
+        "body": "Seek urgent advice for severe lameness, visible deformity, or inability to stand."
+      },
+      {
+        "title": "Reduce Unnecessary Movement",
+        "body": "Avoid chasing, exercising, or transporting the animal without appropriate professional guidance."
+      },
+      {
+        "title": "Follow Veterinary Instructions",
+        "body": "A veterinarian may recommend specific handling, examination, or transport arrangements depending on the suspected injury."
+      }
+    ],
+    "avoid": "Do not force an injured animal to walk. Do not attempt to straighten a visibly deformed limb. Do not apply improvised splints without veterinary guidance. Do not administer human pain medication."
+  },
+  {
+    "name": "Possible Poisoning",
+    "description": "Farm animals may encounter harmful substances through feed, water, pasture plants, agricultural chemicals, or accidental access to medications and other products.",
+    "urgency": "High — Contact a Veterinarian Immediately",
+    "signs": [
+      "Sudden weakness.",
+      "Unusual salivation.",
+      "Tremors or abnormal movements.",
+      "Digestive disturbances.",
+      "Breathing difficulty.",
+      "Changes in coordination.",
+      "Collapse or seizures."
+    ],
+    "steps": [
+      {
+        "title": "Contact a Veterinarian",
+        "body": "Immediately report the suspected exposure, animal species, symptoms, and approximate time of exposure."
+      },
+      {
+        "title": "Prevent Further Exposure",
+        "body": "If safe, prevent the animal from accessing the suspected substance again."
+      },
+      {
+        "title": "Identify the Substance",
+        "body": "Preserve product packaging, labels, photographs, or relevant feed information for the veterinarian."
+      },
+      {
+        "title": "Observe the Animal",
+        "body": "Monitor breathing, movement, responsiveness, and other visible symptoms without unnecessary handling."
+      },
+      {
+        "title": "Follow Veterinary Instructions",
+        "body": "Do not begin treatment unless directed by a qualified professional."
+      }
+    ],
+    "avoid": "Do not induce vomiting. Do not administer household remedies. Do not give unprescribed medications or activated charcoal without veterinary direction. Do not force food or liquids. Do not wait for severe symptoms before seeking advice."
+  },
+  {
+    "name": "Weakness & Collapse",
+    "description": "Severe weakness, inability to stand, or collapse can be associated with many serious conditions, including injury, metabolic disturbances, poisoning, heat stress, or other illness.",
+    "urgency": "Critical — Immediate Veterinary Attention",
+    "signs": [
+      "Sudden collapse.",
+      "Inability to stand.",
+      "Severe weakness.",
+      "Unresponsiveness.",
+      "Abnormal breathing.",
+      "Seizure-like movements.",
+      "Marked changes in awareness."
+    ],
+    "steps": [
+      {
+        "title": "Contact a Veterinarian Immediately",
+        "body": "Describe the animal's species, condition, breathing, responsiveness, and any known recent events."
+      },
+      {
+        "title": "Keep the Area Safe",
+        "body": "Remove nearby hazards if safe. Keep unnecessary people and animals away."
+      },
+      {
+        "title": "Avoid Forcing Movement",
+        "body": "Do not pull, drag, or force the animal to stand."
+      },
+      {
+        "title": "Observe Breathing and Responsiveness",
+        "body": "Monitor visible changes from a safe position and report them to the veterinarian."
+      },
+      {
+        "title": "Follow Emergency Instructions",
+        "body": "The veterinarian may provide species-specific guidance about positioning, handling, or transport."
+      }
+    ],
+    "avoid": "Do not force the animal to stand. Do not pour liquids into its mouth. Do not administer unprescribed medication. Do not attempt unsafe lifting or dragging. Do not delay emergency veterinary contact"
+  }
+]

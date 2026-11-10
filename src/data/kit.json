@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Disposable Gloves",
+    "purpose": "Help reduce direct contact with blood, body fluids, and contaminated materials.",
+    "storage": "Keep clean and dry in their original packaging."
+  },
+  {
+    "name": "Sterile Gauze",
+    "purpose": "May be used for basic wound protection or bleeding control when appropriate and safe.",
+    "storage": "Keep sealed and replace damaged or expired packages."
+  },
+  {
+    "name": "Clean Bandages",
+    "purpose": "May help protect dressings when applied correctly under appropriate guidance.",
+    "storage": "Keep clean, dry, and protected from contamination."
+  },
+  {
+    "name": "Digital Thermometer",
+    "purpose": "Can help measure body temperature when suitable for the species and used by someone trained in safe handling.",
+    "storage": "Keep in a protective case and clean according to manufacturer instructions."
+  },
+  {
+    "name": "Saline Solution",
+    "purpose": "Sterile saline may be useful for certain external cleaning tasks when appropriate.",
+    "storage": "Follow package instructions and expiration dates."
+  },
+  {
+    "name": "Clean Towels",
+    "purpose": "Useful for general cleanliness, drying, or basic supportive handling when appropriate.",
+    "storage": "Keep clean and protected from moisture."
+  },
+  {
+    "name": "First Aid Bag",
+    "purpose": "Keeps essential supplies organized and accessible.",
+    "storage": "Place in a clearly identified, accessible location away from children and animals."
+  },
+  {
+    "name": "Emergency Contact Card",
+    "purpose": "Provides quick access to veterinary phone numbers, farm location details, and emergency transport information.",
+    "storage": "Keep a current copy in the first aid kit."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Newborn",
+    "title": "Newborn Feeding Essentials",
+    "description": "Newborn animals have specialized nutritional needs that differ significantly between species. Many newborn mammals depend on timely access to appropriate colostrum and milk, while newly hatched poultry require suitable starter feed and water.",
+    "considerations": "Confirm that the newborn can feed normally, remains appropriately warm, and receives species-specific nutrition. Feeding difficulties, weakness, or failure to nurse require prompt professional attention.",
+    "mistakes": "Using inappropriate milk substitutes, delaying necessary feeding assistance, and following feeding quantities intended for another species."
+  },
+  {
+    "name": "Young",
+    "title": "Young Animal Nutrition",
+    "description": "Young animals require age-appropriate diets that support growth and normal development. Feeding programs may include milk or milk replacer, starter feeds, forage, or other species-specific products.",
+    "considerations": "Introduce dietary changes gradually and monitor appetite, hydration, and development.",
+    "mistakes": "Abrupt feed transitions, inappropriate supplements, and unsuitable adult feeds."
+  },
+  {
+    "name": "Growing",
+    "title": "Growing Animal Feeding",
+    "description": "Growing animals need balanced nutrition that supports skeletal development, muscle growth, and normal body condition.",
+    "considerations": "Provide species-appropriate protein, energy, vitamins, minerals, and fiber. Requirements depend on growth rate and the animal's individual condition.",
+    "mistakes": "Excessive concentrated feed, unbalanced mineral supplementation, and ignoring changes in body condition."
+  },
+  {
+    "name": "Adult",
+    "title": "Adult Animal Nutrition",
+    "description": "Adult animals require diets appropriate to their species, body condition, activity level, and physiological status.",
+    "considerations": "Maintain consistent access to clean water and appropriate feed. Adjust nutrition when necessary for pregnancy, lactation, work, or other changing requirements.",
+    "mistakes": "Using the same feeding program for animals with substantially different nutritional needs."
+  },
+  {
+    "name": "Senior",
+    "title": "Senior Animal Feeding",
+    "description": "Older animals may experience changes in appetite, dental condition, digestion, mobility, or body condition.",
+    "considerations": "Monitor feeding ability, body condition, and access to feed. Seek professional advice when chewing difficulties, weight loss, or persistent appetite changes occur.",
+    "mistakes": "Ignoring dental problems, sudden dietary changes, and assuming all senior animals need the same feed."
+  }
+]

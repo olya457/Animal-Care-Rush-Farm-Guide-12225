@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Grass Hay",
+    "category": "Forage & Hay",
+    "Category": "Forage & Hay",
+    "Suitable Animals": "Horses, Cows, Sheep, Goats, Rabbits",
+    "Nutritional Role": "Provides dietary fiber and supports normal digestive function in species that rely on forage.",
+    "Feeding Considerations": "Hay should be clean, appropriately dried, and free from visible mold or excessive dust. Its nutritional quality varies depending on plant type, maturity, and storage.",
+    "Potential Risks": "Moldy, contaminated, or poor-quality hay may cause digestive or respiratory problems. Some animals require specific hay types and nutritional adjustments.",
+    "Storage Tips": "Store hay in a dry, well-ventilated location protected from rain, pests, and ground moisture."
+  },
+  {
+    "name": "Alfalfa Hay",
+    "category": "Forage & Hay",
+    "Category": "Forage & Hay",
+    "Suitable Animals": "Selected horses, cattle, sheep, goats, and rabbits depending on nutritional requirements",
+    "Nutritional Role": "A protein- and calcium-rich forage that may be useful in certain feeding programs.",
+    "Feeding Considerations": "Alfalfa is not equally appropriate for all animals or life stages. Its use should depend on the complete diet and individual nutritional requirements.",
+    "Potential Risks": "Excessive protein, calcium, or energy intake may be unsuitable for some animals.",
+    "Storage Tips": "Keep dry and protected from moisture and contamination."
+  },
+  {
+    "name": "Pasture Grass",
+    "category": "Forage & Hay",
+    "Category": "Forage & Hay",
+    "Suitable Animals": "Grazing cattle, sheep, goats, and horses",
+    "Nutritional Role": "Supplies forage, moisture, and nutrients while supporting natural grazing behavior.",
+    "Feeding Considerations": "Pasture quality changes with season, plant species, and growth stage. Introduce significant pasture changes gradually.",
+    "Potential Risks": "Toxic plants, contaminated grazing areas, and sudden access to rich pasture can create health risks.",
+    "Storage Tips": "Not applicable to fresh pasture. Maintain safe grazing areas and inspect vegetation regularly."
+  },
+  {
+    "name": "Corn",
+    "category": "Grains",
+    "Category": "Grains",
+    "Suitable Animals": "Commonly used in formulated feeds for pigs, poultry, and some livestock",
+    "Nutritional Role": "Provides concentrated dietary energy.",
+    "Feeding Considerations": "Corn should be included as part of a nutritionally balanced, species-appropriate ration rather than used as the sole feed.",
+    "Potential Risks": "Excessive grain intake, inappropriate preparation, or contaminated corn may cause serious problems.",
+    "Storage Tips": "Store in a dry, pest-resistant container and inspect for mold."
+  },
+  {
+    "name": "Barley",
+    "category": "Grains",
+    "Category": "Grains",
+    "Suitable Animals": "Used in appropriate rations for cattle, sheep, goats, pigs, and some horses",
+    "Nutritional Role": "Supplies dietary energy and contributes to formulated feed mixtures.",
+    "Feeding Considerations": "Processing methods and suitable amounts vary by species.",
+    "Potential Risks": "Excessive grain intake may cause digestive disturbances, especially in ruminants.",
+    "Storage Tips": "Protect from moisture, insects, and rodents."
+  },
+  {
+    "name": "Oats",
+    "category": "Grains",
+    "Category": "Grains",
+    "Suitable Animals": "Used in selected horse and livestock feeding programs",
+    "Nutritional Role": "Provides energy and contributes fiber relative to some other cereal grains.",
+    "Feeding Considerations": "Oats may be included in balanced diets when additional concentrated energy is appropriate.",
+    "Potential Risks": "Unnecessary grain supplementation may contribute to nutritional imbalance or excess energy intake.",
+    "Storage Tips": "Keep in a cool, dry, clean storage area."
+  },
+  {
+    "name": "Wheat",
+    "category": "Grains",
+    "Category": "Grains",
+    "Suitable Animals": "Used in professionally formulated feeds for certain livestock and poultry",
+    "Nutritional Role": "Provides concentrated energy.",
+    "Feeding Considerations": "Wheat requires careful formulation and processing depending on the animal species.",
+    "Potential Risks": "Excessive or inappropriate inclusion may increase digestive risks.",
+    "Storage Tips": "Store dry and inspect for spoilage or contamination."
+  },
+  {
+    "name": "Carrots",
+    "category": "Vegetables",
+    "Category": "Vegetables",
+    "Suitable Animals": "May be offered as an occasional treat to horses, rabbits, goats, and some other species",
+    "Nutritional Role": "Provides moisture, carbohydrates, and plant nutrients.",
+    "Feeding Considerations": "Use as a supplement or treat, not a replacement for balanced nutrition. Prepare pieces appropriately to reduce choking risk.",
+    "Potential Risks": "Excessive treats or large pieces may cause problems.",
+    "Storage Tips": "Keep fresh, clean, and free from spoilage."
+  },
+  {
+    "name": "Pumpkin",
+    "category": "Vegetables",
+    "Category": "Vegetables",
+    "Suitable Animals": "May be suitable in limited amounts for selected livestock and poultry",
+    "Nutritional Role": "Provides moisture and plant nutrients.",
+    "Feeding Considerations": "Introduce only when appropriate for the species and existing diet.",
+    "Potential Risks": "Spoiled pumpkin or excessive dietary changes can create feeding problems.",
+    "Storage Tips": "Store intact pumpkins in suitable cool, dry conditions and refrigerate cut portions."
+  },
+  {
+    "name": "Leafy Greens",
+    "category": "Vegetables",
+    "Category": "Vegetables",
+    "Suitable Animals": "Selected rabbits, poultry, and other species depending on the plant",
+    "Nutritional Role": "May provide moisture, vitamins, and additional plant nutrients.",
+    "Feeding Considerations": "Different leafy plants have different nutritional properties. Identify the exact plant before feeding.",
+    "Potential Risks": "Certain plants are unsuitable or toxic to specific animals.",
+    "Storage Tips": "Wash appropriately and discard spoiled material."
+  },
+  {
+    "name": "Complete Feed",
+    "category": "Commercial Feed",
+    "Nutritional Role": "A formulated product intended to supply a balanced combination of nutrients for the specified species and production stage.",
+    "Feeding Considerations": "Select a product labeled for the correct animal and life stage. Follow manufacturer instructions and veterinary or nutritionist guidance.",
+    "Potential Risks": "Using feed intended for another species may cause nutritional imbalances or exposure to unsuitable additives.",
+    "Storage Tips": "Keep packaging closed and follow labeled storage and expiration instructions."
+  },
+  {
+    "name": "Pelleted Feed",
+    "category": "Commercial Feed",
+    "Nutritional Role": "Provides nutrients in a compact, processed form. Composition varies considerably between products.",
+    "Feeding Considerations": "Choose species-appropriate pellets and verify whether they are complete feed or supplemental feed.",
+    "Potential Risks": "Pellets designed for one species may be inappropriate for another.",
+    "Storage Tips": "Keep dry and inspect for mold, insects, or unusual odors."
+  },
+  {
+    "name": "Starter Feed",
+    "category": "Commercial Feed",
+    "Nutritional Role": "Formulated to support the nutritional requirements of specific young animals.",
+    "Feeding Considerations": "Use only for the animal species and age group indicated on the product label.",
+    "Potential Risks": "Incorrect starter feed may fail to meet nutritional needs or contain inappropriate ingredients.",
+    "Storage Tips": "Follow manufacturer instructions and avoid prolonged exposure to heat or moisture."
+  },
+  {
+    "name": "Mineral Supplements",
+    "category": "Minerals",
+    "Nutritional Role": "Supply specific minerals needed for normal body functions.",
+    "Feeding Considerations": "Mineral requirements differ by species, diet, age, and production stage.",
+    "Potential Risks": "Excessive supplementation can be harmful. Some species are particularly sensitive to certain minerals, such as copper in sheep.",
+    "Storage Tips": "Keep products in their original labeled packaging and protect them from moisture."
+  },
+  {
+    "name": "Salt Supplements",
+    "category": "Minerals",
+    "Nutritional Role": "Provide sodium and chloride when supplementation is appropriate.",
+    "Feeding Considerations": "Use species-specific products according to a suitable feeding plan.",
+    "Potential Risks": "Inappropriate supplementation or inadequate drinking water can create serious risks.",
+    "Storage Tips": "Keep dry and follow product instructions."
+  },
+  {
+    "name": "Fresh Drinking Water",
+    "category": "Water",
+    "Category": "Water",
+    "Suitable Animals": "All farm animals",
+    "Nutritional Role": "Essential for hydration, digestion, temperature regulation, and normal body functions.",
+    "Feeding Considerations": "Provide reliable access to clean water appropriate for the animal's species and life stage. Water needs change with temperature, diet, activity, and physiological condition.",
+    "Potential Risks": "Dehydration, contamination, frozen drinking systems, and malfunctioning equipment.",
+    "Storage Tips": "Clean containers regularly and protect water systems from contamination."
+  }
+]

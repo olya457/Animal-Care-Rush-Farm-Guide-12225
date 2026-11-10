@@ -1,0 +1,52 @@
+{
+  "Cows": [
+    "Normal Mooing",
+    "Repeated Calling",
+    "Calf Calling",
+    "Low Vocalization",
+    "Distress Calling"
+  ],
+  "Pigs": [
+    "Grunting",
+    "Squealing",
+    "Social Calling",
+    "Feeding Sounds",
+    "Alarm Vocalization"
+  ],
+  "Sheep": [
+    "Bleating",
+    "Lamb Calling",
+    "Flock Calling",
+    "Repeated Bleating",
+    "Distress Vocalization"
+  ],
+  "Goats": [
+    "Normal Bleating",
+    "Kid Calling",
+    "Social Calling",
+    "Loud Bleating",
+    "Distress Calling"
+  ],
+  "Chickens": [
+    "Clucking",
+    "Crowing",
+    "Alarm Call",
+    "Chick Calling",
+    "Laying Vocalization"
+  ],
+  "Ducks": [
+    "Quacking",
+    "Soft Contact Calls",
+    "Group Calling",
+    "Alarm Vocalization",
+    "Duckling Calls"
+  ],
+  "Horses": ["Neighing", "Nickering", "Snorting", "Squealing", "Blowing"],
+  "Rabbits": [
+    "Soft Grunting",
+    "Thumping",
+    "Tooth Purring",
+    "Growling",
+    "Distress Vocalization"
+  ]
+}

@@ -1,97 +1,68 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Animal Care Rush Farm Guide
 
-# Getting Started
+React Native + TypeScript application with React Navigation native stacks and five persistent bottom tabs. Uses only the images bundled in `src/assets`.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Run
 
-## Step 1: Start Metro
-
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
-
-To start the Metro dev server, run the following command from the root of your React Native project:
+Use Node 22.11 or newer.
 
 ```sh
-# Using npm
+npm install
 npm start
-
-# OR using Yarn
-yarn start
-```
-
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
 npm run ios
-
-# OR using Yarn
-yarn ios
+npm run android
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+For iOS, install CocoaPods dependencies after changing native packages:
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+```sh
+cd ios
+pod install
+```
 
-## Step 3: Modify your app
+## Structure
 
-Now that you have successfully run the app, let's make changes!
+- `src/assets`: descriptively named local images.
+- `src/components`: shared responsive UI and audio import/player.
+- `src/data`: animal profiles and structured reference content from the supplied material.
+- `src/navigation`: typed routes, native stacks and bottom tabs.
+- `src/screens`: onboarding and five feature areas.
+- `src/storage`: serialized AsyncStorage persistence for onboarding, contacts, notes, checklists, inspections and imported recording locations.
+- `src/theme`: shared colors.
+- `src/utils`: feeding, behavior and inspection assessment logic.
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## Features
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+The splash displays local background and logo images with a four-second WebView loading animation. First launch opens five onboarding pages; subsequent launches open the main app. The introduction can be replayed from Settings.
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+Care includes eight searchable species, daily routines, species-positioned body markers, notes and seven-item checklists. Feeding includes 16 detailed feed records, 49 selectable foods, five life stages, a conservative species-aware considerations checker, and daily observation routines. Behavior includes species-specific signals, comparisons, a four-question check, and a local audio library populated by the user. Comfort includes eight housing profiles, schematic interactive maps, five-area inspections, calculated recommendations and an improvement library. First aid includes six emergency categories, separate heat/cold instructions, veterinary dialing, eight supply entries and preparation checks.
 
-## Congratulations! :tada:
+No fictional contacts, notes, recordings or completed checks are preloaded. Reference content is bundled; user information is saved locally. Audio imports are copied into the application's document directory.
 
-You've successfully run and modified your React Native App. :partying_face:
+The supplied images do not include dedicated feed photos, housing photos or behavior-state comparison photos. Species photographs and labeled schematic housing plans are used where appropriate. Imported sound recordings are supplied by the user; the app does not download audio or images.
 
-### Now what?
+## Validation
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+```sh
+npx tsc --noEmit
+npm run lint
+npm test -- --runInBand
+```
 
-# Troubleshooting
+Tests cover urgent behavior precedence, species and newborn feed rules, incomplete inspection counts, reference data integrity and storage restoration. Device testing should include audio import/playback, phone handoff, large accessibility fonts, process restart and both platforms before release.
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+## Learning, animation and adaptive displays
 
-# Learn More
+The Farm Learning Library contains five offline guides and ten English external resources. Search by title, topic or publisher; filter by format; save resources and mark them reviewed. These choices persist locally. External links open in the system browser; no video is downloaded automatically. University of Minnesota pages may restrict automated link checks; the links are to their public, indexed resource libraries.
 
-To learn more about React Native, take a look at the following resources:
+Sources: [Iowa State University CFSPH](https://www.cfsph.iastate.edu/emergency-response/just-in-time-training/), [University of Minnesota Extension](https://extension.umn.edu/horse/horse-nutrition), and [Penn State Extension](https://extension.psu.edu/should-you-raise-poultry).
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Layouts respond to actual window and content widths, rotation and accessibility text size. Compact screens use one or two grid columns; expanded layouts use four columns, a side navigation rail where there is room, and a list/detail learning layout. No navigation or form state is reset when the layout changes. iOS uses a window-scene lifecycle and supports landscape orientations.
+
+The iOS `FarmRegionObserver` reads active division and occlusion regions from UIKit on iOS 27.1+. While an active fold divides the display, interactive content stays in a usable pane, away from the fold and camera region. Fully open displays use the wider responsive layout. Older iOS and Android use ordinary window resizing and safe areas. This is not an Android hinge-posture bridge.
+
+Duo implementation follows [Apple’s preparation guidance](https://developer.apple.com/iphone-duo/prepare/) and the installed iOS 27.1 SDK headers. Simulator-target compilation and automated geometry tests do not replace hands-on testing of every fold posture.
+
+Shared entrance transitions, press feedback, animated progress and subtle botanical accents cover the app screens. Animations stop on inactive screens and respect Reduce Motion. Onboarding uses an illustration/text split on wide screens and a scrollable composition on compact screens.
+
+All 27 images use `farm-` filenames. Two identical extra gauze images were removed. The new care and first-aid photographs are connected to the learning library, emergency overviews and kit item details. The unused starter-screen package, unused direct Babel preset dependency, starter launch-screen branding and unused style were removed. Application source screens contain no comments.

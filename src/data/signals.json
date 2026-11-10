@@ -1,0 +1,536 @@
+{
+  "Pigs": [
+    {
+      "name": "Rooting",
+      "status": "Normal",
+      "description": "Pigs explore their surroundings by using their snouts to investigate soil, bedding, and objects."
+    },
+    {
+      "name": "Group Resting",
+      "status": "Normal",
+      "description": "Pigs often rest near familiar group members when environmental conditions are comfortable."
+    },
+    {
+      "name": "Repeated Squealing",
+      "status": "Observe",
+      "description": "Vocalization may occur during excitement, social interaction, handling, or distress."
+    },
+    {
+      "name": "Tail Biting",
+      "status": "Needs Attention",
+      "description": "Repeated biting of other pigs' tails can indicate a serious welfare problem requiring prompt intervention."
+    },
+    {
+      "name": "Reduced Activity",
+      "status": "Needs Attention",
+      "description": "Unusual inactivity may be associated with illness, discomfort, or unsuitable environmental conditions."
+    },
+    {
+      "name": "Aggressive Fighting",
+      "status": "Needs Attention",
+      "description": "Persistent fighting may cause injuries and indicate competition or social stress."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Sheep": [
+    {
+      "name": "Flock Following",
+      "status": "Normal",
+      "description": "Sheep commonly move and graze together as a social group."
+    },
+    {
+      "name": "Repeated Bleating",
+      "status": "Observe",
+      "description": "Calling may be associated with communication, separation, feeding expectations, or distress."
+    },
+    {
+      "name": "Regular Grazing",
+      "status": "Normal",
+      "description": "Healthy sheep spend significant periods grazing or consuming appropriate forage."
+    },
+    {
+      "name": "Isolation From Flock",
+      "status": "Needs Attention",
+      "description": "Sudden separation may indicate illness, discomfort, stress, or reproductive behavior."
+    },
+    {
+      "name": "Excessive Scratching",
+      "status": "Needs Attention",
+      "description": "Frequent rubbing or scratching may indicate skin irritation or parasite-related problems."
+    },
+    {
+      "name": "Difficulty Walking",
+      "status": "Needs Attention",
+      "description": "Limping or reluctance to move may indicate hoof problems, injury, or pain."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Goats": [
+    {
+      "name": "Climbing & Exploring",
+      "status": "Normal",
+      "description": "Goats naturally investigate objects and elevated surfaces."
+    },
+    {
+      "name": "Social Head Contact",
+      "status": "Observe",
+      "description": "Head contact can occur during play or social competition; force and context matter."
+    },
+    {
+      "name": "Frequent Bleating",
+      "status": "Observe",
+      "description": "Vocalization may relate to social communication, separation, or unmet needs."
+    },
+    {
+      "name": "Reduced Browsing",
+      "status": "Needs Attention",
+      "description": "A sudden decrease in normal feeding activity may indicate discomfort or illness."
+    },
+    {
+      "name": "Repeated Head Shaking",
+      "status": "Observe",
+      "description": "Occasional shaking can be normal, but persistent shaking may indicate irritation or another problem."
+    },
+    {
+      "name": "Unusual Isolation",
+      "status": "Needs Attention",
+      "description": "A goat that unexpectedly avoids the group should be observed for additional warning signs."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Chickens": [
+    {
+      "name": "Dust Bathing",
+      "status": "Normal",
+      "description": "Chickens use dust bathing as part of natural feather maintenance."
+    },
+    {
+      "name": "Ground Scratching",
+      "status": "Normal",
+      "description": "Chickens scratch and peck while searching for food and exploring their environment."
+    },
+    {
+      "name": "Alarm Calling",
+      "status": "Observe",
+      "description": "Sharp vocalizations may indicate a perceived threat or disturbance."
+    },
+    {
+      "name": "Feather Pecking",
+      "status": "Needs Attention",
+      "description": "Persistent feather pecking can lead to injuries and may reflect management or welfare problems."
+    },
+    {
+      "name": "Unusual Inactivity",
+      "status": "Needs Attention",
+      "description": "A chicken that remains inactive, weak, or separated from the flock may need prompt assessment."
+    },
+    {
+      "name": "Open-Mouth Breathing",
+      "status": "Warning",
+      "description": "Persistent open-mouth breathing, especially with weakness or respiratory effort, requires urgent attention."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Ducks": [
+    {
+      "name": "Feather Preening",
+      "status": "Normal",
+      "description": "Ducks regularly arrange and clean their feathers using their bills."
+    },
+    {
+      "name": "Dabbling",
+      "status": "Normal",
+      "description": "Ducks naturally explore water and soft surfaces while searching for food."
+    },
+    {
+      "name": "Group Swimming",
+      "status": "Normal",
+      "description": "Swimming and group movement can be part of normal waterfowl behavior."
+    },
+    {
+      "name": "Repeated Loud Calling",
+      "status": "Observe",
+      "description": "Vocalizations may relate to communication, excitement, disturbance, or distress."
+    },
+    {
+      "name": "Difficulty Walking",
+      "status": "Needs Attention",
+      "description": "Limping or reluctance to move may indicate foot or leg problems."
+    },
+    {
+      "name": "Unusual Feather Condition",
+      "status": "Needs Attention",
+      "description": "Poor feather condition or abnormal grooming may indicate environmental or health concerns."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Horses": [
+    {
+      "name": "Relaxed Ear Position",
+      "status": "Normal",
+      "description": "Ears in a relaxed position may accompany calm behavior, depending on the full body posture."
+    },
+    {
+      "name": "Ear Pinning",
+      "status": "Observe",
+      "description": "Ears held tightly backward may indicate irritation, discomfort, or defensive behavior."
+    },
+    {
+      "name": "Tail Swishing",
+      "status": "Observe",
+      "description": "Tail movement can repel insects but may also accompany irritation or agitation."
+    },
+    {
+      "name": "Repeated Pawing",
+      "status": "Observe",
+      "description": "Pawing may occur during anticipation, frustration, or discomfort."
+    },
+    {
+      "name": "Repeated Rolling",
+      "status": "Warning",
+      "description": "Repeated rolling with distress, flank watching, or other abnormal signs may indicate colic and requires urgent veterinary contact."
+    },
+    {
+      "name": "Difficulty Standing",
+      "status": "Warning",
+      "description": "A horse unable to stand normally needs immediate veterinary assistance."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Rabbits": [
+    {
+      "name": "Binkying",
+      "status": "Normal",
+      "description": "Sudden jumps and twists may occur during playful or excited behavior."
+    },
+    {
+      "name": "Nose Twitching",
+      "status": "Normal",
+      "description": "Nose movement is a common part of rabbit behavior and environmental exploration."
+    },
+    {
+      "name": "Gentle Grooming",
+      "status": "Normal",
+      "description": "Rabbits regularly groom themselves and may groom compatible companions."
+    },
+    {
+      "name": "Foot Thumping",
+      "status": "Observe",
+      "description": "Thumping may occur when a rabbit detects a threat or becomes alarmed."
+    },
+    {
+      "name": "Reduced Appetite",
+      "status": "Warning",
+      "description": "A rabbit that stops eating or produces markedly fewer droppings needs prompt veterinary assessment."
+    },
+    {
+      "name": "Hunched Posture",
+      "status": "Needs Attention",
+      "description": "Persistent hunching, especially with inactivity or reduced appetite, may indicate pain or illness."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ],
+  "Cows": [
+    {
+      "name": "Repeated Mooing",
+      "status": "Observe",
+      "description": "Cows use vocalizations to communicate with other cattle and respond to their surroundings. Repeated mooing may occur during separation, feeding anticipation, social interaction, or discomfort."
+    },
+    {
+      "name": "Regular Grazing",
+      "status": "Normal",
+      "description": "Observe appetite, comfortable movement, and normal interaction with the herd."
+    },
+    {
+      "name": "Difficulty Standing",
+      "status": "Warning",
+      "description": "Inability to stand requires prompt veterinary assessment."
+    },
+    {
+      "name": "Isolation From Herd",
+      "status": "Needs Attention",
+      "description": "Observe changes in appetite, movement, and social interaction."
+    },
+    {
+      "name": "Unusual Silence",
+      "status": "Observe",
+      "description": "A change in normal vocal activity should be interpreted alongside appetite, movement, social contact and the environment.",
+      "category": "Sounds & Calls"
+    },
+    {
+      "name": "Body Posture",
+      "status": "Observe",
+      "description": "Compare stance, head position and comfort with the animal\u2019s usual posture. Look for additional signs of pain or difficulty moving.",
+      "category": "Body Language"
+    },
+    {
+      "name": "Changes in Drinking",
+      "status": "Observe",
+      "description": "Review water availability and observe changes from the normal drinking routine. Seek veterinary advice for persistent changes or other concerning signs.",
+      "category": "Eating Behavior"
+    },
+    {
+      "name": "Changes in Resting Pattern",
+      "status": "Observe",
+      "description": "Observe how often the animal rests, whether it rises comfortably, and how it behaves after resting.",
+      "category": "Rest & Sleep"
+    },
+    {
+      "name": "Isolation From Group",
+      "status": "Needs Attention",
+      "description": "Unexpected separation from familiar animals may accompany stress, discomfort or illness. Review the full context and seek advice if it persists.",
+      "category": "Social Behavior"
+    },
+    {
+      "name": "Repetitive Movements",
+      "status": "Observe",
+      "description": "Repeated movements may have several causes. Note frequency, context and any changes in appetite, posture or responsiveness.",
+      "category": "Unusual Actions"
+    }
+  ]
+}

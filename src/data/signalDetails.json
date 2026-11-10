@@ -1,0 +1,30 @@
+{
+  "Repeated Mooing": {
+    "Possible Meaning": "Cows use vocalizations to communicate with other cattle and respond to their surroundings. Repeated mooing may occur during separation, feeding anticipation, social interaction, or discomfort.",
+    "Common Causes": "Changes in herd structure, separation from calves, unfamiliar environments, feeding routines, or stressful situations may influence vocalization.",
+    "What to Observe": "Pay attention to the frequency and intensity of calling. Check whether the cow is eating normally, moving comfortably, and interacting with the herd.",
+    "Recommended Action": "Inspect the environment for disturbances and confirm that the cow has access to water, feed, and appropriate social contact.",
+    "Warning Signs": "Persistent unusual vocalization accompanied by weakness, breathing difficulty, severe restlessness, or other concerning symptoms requires veterinary assessment."
+  },
+  "Tail Biting": {
+    "Possible Meaning": "Tail biting is a harmful behavior that can cause injuries and indicate problems within the housing or management environment.",
+    "Common Causes": "Potential contributing factors include limited enrichment, competition, environmental stress, inappropriate stocking conditions, and other welfare concerns.",
+    "What to Observe": "Look for damaged tails, bleeding, repeated biting, agitation, and changes in group interactions.",
+    "Recommended Action": "Protect injured animals, contact a veterinarian when injuries occur, and review housing conditions, enrichment, feeding access, and group management.",
+    "Warning Signs": "Open wounds, severe bleeding, swelling, or signs of infection require prompt professional attention."
+  },
+  "Repeated Rolling": {
+    "Possible Meaning": "Horses may roll normally for comfort or grooming. However, repeated rolling associated with distress can indicate abdominal pain, including colic.",
+    "Common Causes": "Normal rolling can occur during routine activity. Abnormal repeated rolling may accompany digestive discomfort or other painful conditions.",
+    "What to Observe": "Look for flank watching, pawing, sweating, reduced appetite, unusual posture, or repeated attempts to lie down.",
+    "Recommended Action": "Contact a veterinarian immediately if colic is suspected. Keep yourself safe around a distressed horse and follow professional instructions.",
+    "Warning Signs": "Severe pain, repeated rolling, collapse, or inability to stand requires emergency veterinary care."
+  },
+  "Reduced Appetite": {
+    "Possible Meaning": "Reduced food intake in rabbits can be associated with dental problems, digestive disturbances, pain, or other illness.",
+    "Common Causes": "Potential causes include changes in diet, dental discomfort, stress, digestive problems, or underlying disease.",
+    "What to Observe": "Check hay consumption, drinking behavior, droppings, movement, and general responsiveness.",
+    "Recommended Action": "Contact a rabbit-experienced veterinarian promptly when appetite decreases significantly or droppings become markedly reduced.",
+    "Warning Signs": "Complete refusal to eat, very few or no droppings, severe weakness, or a painful posture requires urgent veterinary assessment."
+  }
+}
