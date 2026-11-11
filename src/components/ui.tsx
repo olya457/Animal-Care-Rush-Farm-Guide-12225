@@ -376,7 +376,7 @@ export function AnimalGrid({
 }) {
   const layout = useResponsiveLayout();
   const columns = layout.columns;
-  const tileWidth = (layout.width - (columns - 1) * 10) / columns;
+  const tileWidth = Math.floor((layout.width - (columns - 1) * 10) / columns);
   const orderedAnimals = [
     ...order.flatMap(id => animals.filter(animal => animal.id === id)),
     ...animals.filter(animal => !order.includes(animal.id)),
@@ -618,7 +618,6 @@ export const s = StyleSheet.create({
   accordionBody: { paddingHorizontal: 15, paddingBottom: 15, gap: 10 },
   hero: { width: '100%', overflow: 'hidden', borderRadius: 15 },
   heroImage: { width: '100%' },
-  rounded: { borderRadius: 13 },
   heroOverlay: { padding: 16, backgroundColor: c.card },
   heroTitle: { color: c.text, fontSize: 18, fontWeight: '600', lineHeight: 24 },
   tag: {

@@ -1,15 +1,16 @@
+import { MotionPressable } from '../components/Motion';
 import { useViewportSafeArea } from '../hooks/useViewportSafeArea';
 import React, { useEffect, useState } from 'react';
-import { Image, Keyboard, Pressable, StyleSheet, View } from 'react-native';
+import { Image, Keyboard, StyleSheet, View } from 'react-native';
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
 import { colors as c } from '../theme';
 import { useResponsiveLayout } from '../hooks/useResponsiveLayout';
 const icons = {
-  Care: require('../assets/nav-care.png'),
-  Feeding: require('../assets/nav-feeding.png'),
-  Behavior: require('../assets/nav-behavior.png'),
-  Comfort: require('../assets/nav-comfort.png'),
-  'First Aid': require('../assets/nav-first-aid.png'),
+  Care: require('../assets/farm-nav-care.png'),
+  Feeding: require('../assets/farm-nav-feeding.png'),
+  Behavior: require('../assets/farm-nav-behavior.png'),
+  Comfort: require('../assets/farm-nav-comfort.png'),
+  'First Aid': require('../assets/farm-nav-first-aid.png'),
 };
 function TabIcon({ name, color }: { name: string; color: string }) {
   return (
@@ -60,7 +61,7 @@ function FloatingTabBar({
         const focused = state.index === index;
         const options = descriptors[route.key].options;
         return (
-          <Pressable
+          <MotionPressable
             key={route.key}
             accessibilityRole="tab"
             accessibilityState={{ selected: focused }}
@@ -83,14 +84,13 @@ function FloatingTabBar({
             }
           >
             <TabIcon name={route.name} color={focused ? c.blue : '#95A2BA'} />
-          </Pressable>
+          </MotionPressable>
         );
       })}
     </View>
   );
 }
 
-// React Navigation invokes this callback directly; hooks belong in the element.
 export function renderFloatingTabBar(props: BottomTabBarProps) {
   return <FloatingTabBar {...props} />;
 }

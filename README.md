@@ -33,7 +33,7 @@ pod install
 
 ## Features
 
-The splash displays local background and logo images with a four-second WebView loading animation. First launch opens five onboarding pages; subsequent launches open the main app. The introduction can be replayed from Settings.
+The splash displays local background and logo images with a four-second native seed-bounce loading animation. First launch opens five onboarding pages; subsequent launches open the main app. The introduction can be replayed from Settings.
 
 Care includes eight searchable species, daily routines, species-positioned body markers, notes and seven-item checklists. Feeding includes 16 detailed feed records, 49 selectable foods, five life stages, a conservative species-aware considerations checker, and daily observation routines. Behavior includes species-specific signals, comparisons, a four-question check, and a local audio library populated by the user. Comfort includes eight housing profiles, schematic interactive maps, five-area inspections, calculated recommendations and an improvement library. First aid includes six emergency categories, separate heat/cold instructions, veterinary dialing, eight supply entries and preparation checks.
 
@@ -66,3 +66,5 @@ Duo implementation follows [Apple’s preparation guidance](https://developer.ap
 Shared entrance transitions, press feedback, animated progress and subtle botanical accents cover the app screens. Animations stop on inactive screens and respect Reduce Motion. Onboarding uses an illustration/text split on wide screens and a scrollable composition on compact screens.
 
 All 27 images use `farm-` filenames. Two identical extra gauze images were removed. The new care and first-aid photographs are connected to the learning library, emergency overviews and kit item details. The unused starter-screen package, unused direct Babel preset dependency, starter launch-screen branding and unused style were removed. Application source screens contain no comments.
+
+The learning library includes English poultry care articles and a small-flock biosecurity video from University of Minnesota Extension. Nested columns measure their own width before laying out cards; portrait phones stack the learning list and preview. Navigation buttons share the app’s native press animation and respect Reduce Motion.

@@ -11,7 +11,7 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
-		CF71C285A3F1E4C2A8726038 /* AnimalCareRushFarmGuide/FarmRegionObserver.mm in Sources */ = {isa = PBXBuildFile; fileRef = 25DA04BF4522647590E7BF91 /* AnimalCareRushFarmGuide/FarmRegionObserver.mm */; };
+		CF71C285A3F1E4C2A8726038 /* FarmRegionObserver.mm in Sources */ = {isa = PBXBuildFile; fileRef = 25DA04BF4522647590E7BF91 /* FarmRegionObserver.mm */; };
 		E7F94450C25A483FD5CD5AF8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		ECD095BE773D23088215417F /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4468DDDAF5FAF1342439621D /* AVFoundation.framework */; };
 /* End PBXBuildFile section */
@@ -21,7 +21,7 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = AnimalCareRushFarmGuide/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = AnimalCareRushFarmGuide/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = AnimalCareRushFarmGuide/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		25DA04BF4522647590E7BF91 /* AnimalCareRushFarmGuide/FarmRegionObserver.mm */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.objcpp; path = AnimalCareRushFarmGuide/FarmRegionObserver.mm; sourceTree = "<group>"; };
+		25DA04BF4522647590E7BF91 /* FarmRegionObserver.mm */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.objcpp; path = AnimalCareRushFarmGuide/FarmRegionObserver.mm; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-AnimalCareRushFarmGuide.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnimalCareRushFarmGuide.debug.xcconfig"; path = "Target Support Files/Pods-AnimalCareRushFarmGuide/Pods-AnimalCareRushFarmGuide.debug.xcconfig"; sourceTree = "<group>"; };
 		4468DDDAF5FAF1342439621D /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
 		5709B34CF0A7D63546082F79 /* Pods-AnimalCareRushFarmGuide.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnimalCareRushFarmGuide.release.xcconfig"; path = "Target Support Files/Pods-AnimalCareRushFarmGuide/Pods-AnimalCareRushFarmGuide.release.xcconfig"; sourceTree = "<group>"; };
@@ -52,7 +52,7 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
-				25DA04BF4522647590E7BF91 /* AnimalCareRushFarmGuide/FarmRegionObserver.mm */,
+				25DA04BF4522647590E7BF91 /* FarmRegionObserver.mm */,
 			);
 			name = AnimalCareRushFarmGuide;
 			sourceTree = "<group>";
@@ -198,13 +198,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-AnimalCareRushFarmGuide/Pods-AnimalCareRushFarmGuide-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-AnimalCareRushFarmGuide/Pods-AnimalCareRushFarmGuide-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -241,13 +237,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-AnimalCareRushFarmGuide/Pods-AnimalCareRushFarmGuide-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-AnimalCareRushFarmGuide/Pods-AnimalCareRushFarmGuide-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -262,7 +254,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
-				CF71C285A3F1E4C2A8726038 /* AnimalCareRushFarmGuide/FarmRegionObserver.mm in Sources */,
+				CF71C285A3F1E4C2A8726038 /* FarmRegionObserver.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

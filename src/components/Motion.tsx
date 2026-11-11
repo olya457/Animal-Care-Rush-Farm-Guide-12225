@@ -4,6 +4,7 @@ import {
   Easing,
   Pressable,
   StyleSheet,
+  View,
   type PressableProps,
   type StyleProp,
   type ViewStyle,
@@ -170,7 +171,62 @@ export function FarmBreeze({ active = true }: { active?: boolean }) {
     </Animated.View>
   );
 }
+export function FarmLoader() {
+  const reduced = useReducedMotion();
+  const phase = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (reduced) {
+      phase.setValue(0);
+      return;
+    }
+    const loop = Animated.loop(
+      Animated.timing(phase, {
+        toValue: 1,
+        duration: 1400,
+        easing: Easing.linear,
+        useNativeDriver: true,
+        isInteraction: false,
+      }),
+    );
+    loop.start();
+    return () => loop.stop();
+  }, [phase, reduced]);
+  return (
+    <View accessibilityLabel="Loading farm guide" style={styles.loader}>
+      {['#3884FF', '#D96CA8', '#E9BD59'].map((color, index) => {
+        const peak = 0.2 + index * 0.2;
+        return (
+          <Animated.View
+            key={color}
+            style={[
+              styles.seed,
+              {
+                backgroundColor: color,
+                transform: [
+                  {
+                    translateY: phase.interpolate({
+                      inputRange: [0, peak, Math.min(1, peak + 0.2), 1],
+                      outputRange: [0, -7, 0, 0],
+                    }),
+                  },
+                ],
+              },
+            ]}
+          />
+        );
+      })}
+    </View>
+  );
+}
 const styles = StyleSheet.create({
+  loader: {
+    flex: 1,
+    flexDirection: 'row',
+    gap: 8,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  seed: { width: 8, height: 8, borderRadius: 4 },
   breeze: { flexDirection: 'row', gap: 9, alignItems: 'center' },
   leaf: { color: '#40C89A', fontSize: 30 },
   spark: { color: '#E9BD59', fontSize: 18 },

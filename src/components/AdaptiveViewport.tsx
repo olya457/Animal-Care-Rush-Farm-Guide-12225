@@ -19,7 +19,6 @@ import {
 import { colors } from '../theme';
 const BackdropContext = createContext({ x: 0, y: 0, width: 0, height: 0 });
 
-// Decorative backgrounds can extend behind reserved regions; controls cannot.
 export function ViewportBackdrop({ children }: { children: React.ReactNode }) {
   const bounds = useContext(BackdropContext);
   return (

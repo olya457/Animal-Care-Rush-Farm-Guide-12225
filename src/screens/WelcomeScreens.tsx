@@ -11,27 +11,19 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import LinearGradient from 'react-native-linear-gradient';
-import { WebView } from 'react-native-webview';
 import { assets } from '../data/assets';
 import { Button, s } from '../components/ui';
-import { Reveal, FarmBreeze } from '../components/Motion';
+import { Reveal, FarmBreeze, FarmLoader } from '../components/Motion';
 import { useResponsiveLayout } from '../hooks/useResponsiveLayout';
-import { useReducedMotion } from '../hooks/useReducedMotion';
 import { useStorage } from '../storage/AppStorage';
 import { ViewportBackdrop } from '../components/AdaptiveViewport';
-const loaderHtml =
-  '<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><style>html,body{margin:0;background:transparent;height:100%;overflow:hidden}body{display:flex;align-items:center;justify-content:center;gap:7px}i{width:7px;height:7px;border-radius:50%;background:#3884ff;animation:p 1s infinite}i:nth-child(2){background:#d96ca8;animation-delay:.18s}i:nth-child(3){background:#e9bd59;animation-delay:.36s}@keyframes p{0%,80%,100%{opacity:.35;transform:scale(.8)}40%{opacity:1;transform:scale(1.3)}}</style></head><body><i></i><i></i><i></i><script>setTimeout(function(){window.ReactNativeWebView.postMessage("complete")},4000)</script></body></html>';
 export function SplashScreen({ onDone }: { onDone: () => void }) {
   const { width, height, landscape } = useResponsiveLayout();
   const safeArea = useViewportSafeArea();
-  const reduced = useReducedMotion();
-  const [failed, setFailed] = useState(false);
   useEffect(() => {
-    if (failed) {
-      const timer = setTimeout(onDone, 4000);
-      return () => clearTimeout(timer);
-    }
-  }, [failed, onDone]);
+    const timer = setTimeout(onDone, 4000);
+    return () => clearTimeout(timer);
+  }, [onDone]);
   return (
     <View style={styles.fill}>
       <ViewportBackdrop>
@@ -77,27 +69,7 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
               Practical care, right in your pocket.
             </Text>
             <View style={styles.loader}>
-              <WebView
-                originWhitelist={['*']}
-                source={{
-                  html: reduced
-                    ? loaderHtml.replace(
-                        'animation:p 1s infinite',
-                        'animation:none',
-                      )
-                    : loaderHtml,
-                }}
-                style={styles.web}
-                scrollEnabled={false}
-                onMessage={event => {
-                  if (event.nativeEvent.data === 'complete') {
-                    onDone();
-                  }
-                }}
-                onError={() => setFailed(true)}
-                onContentProcessDidTerminate={() => setFailed(true)}
-                onRenderProcessGone={() => setFailed(true)}
-              />
+              <FarmLoader />
             </View>
           </View>
         </ScrollView>
@@ -256,7 +228,6 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   loader: { height: 55, width: 100, marginTop: 26, marginBottom: 14 },
-  web: { backgroundColor: 'transparent' },
   skipRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',

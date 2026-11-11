@@ -25,6 +25,43 @@ const source =
   'https://www.cfsph.iastate.edu/emergency-response/just-in-time-training/';
 export const learningResources: LearningResource[] = [
   {
+    id: 'backyard-layer-care',
+    title: 'Raising chickens for eggs',
+    topic: 'Daily care',
+    format: 'Article',
+    publisher: 'University of Minnesota Extension',
+    duration: 'Reference article',
+    image: 'chicken',
+    summary:
+      'An English reference covering backyard flock planning, feeding, housing and daily care.',
+    url: 'https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs',
+  },
+  {
+    id: 'layer-chicks-pullets',
+    title: 'Raising layer chicks and pullets',
+    topic: 'Feeding',
+    format: 'Article',
+    publisher: 'University of Minnesota Extension',
+    duration: 'Reference article',
+    image: 'chicken',
+    summary:
+      'Learn about preparing housing and caring for young birds as they grow into a laying flock.',
+    url: 'https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets',
+  },
+  {
+    id: 'small-flock-biosecurity',
+    title: 'Small flock biosecurity: protecting your birds',
+    topic: 'Housing',
+    format: 'Video',
+    publisher: 'University of Minnesota Extension',
+    duration: '13 min video',
+    image: 'chicken',
+    summary:
+      'Open the small-scale poultry resource page and choose the English biosecurity video to learn about protecting a backyard flock.',
+    url: 'https://extension.umn.edu/poultry/small-scale-poultry',
+  },
+
+  {
     id: 'daily-observation',
     title: 'A calmer daily care routine',
     topic: 'Daily care',

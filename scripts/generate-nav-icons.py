@@ -17,7 +17,7 @@ def icon(name, draw):
     def oval(box, fill=False):
         d.ellipse(tuple(round(v*S) for v in box), fill='white' if fill else None, outline='white', width=round(1.7*S))
     draw(line, oval)
-    image.resize((96,96),Image.Resampling.LANCZOS).save(OUT / f'nav-{name}.png')
+    image.resize((96,96),Image.Resampling.LANCZOS).save(OUT / f'farm-nav-{name}.png')
 
 def paw(l,o):
     for b in [(3,6,7,11),(8,3,11.5,8),(13,3,16.5,8),(17,6,21,11)]: o(b)

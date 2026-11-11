@@ -1,6 +1,5 @@
 export type Rect = { x: number; y: number; width: number; height: number };
 export type ReservedRegion = Rect & { kind: 'division' | 'occlusion' };
-// A corner already excluded above the viewport must not also indent its side.
 export function clearedOcclusionEdges(
   frame: Rect,
   regions: ReservedRegion[],
@@ -54,9 +53,6 @@ export function usableFrame(
   }
   const occlusions = regions.filter(r => r.kind === 'occlusion');
   if (preferSideForCorners) {
-    // Keep all alternatives until every region has been processed. Duo reports
-    // the camera separately inside its larger status region; choosing early
-    // makes the result depend on which of those arrives first.
     let candidates = [frame];
     for (const region of occlusions) {
       candidates = candidates.flatMap(candidate => {

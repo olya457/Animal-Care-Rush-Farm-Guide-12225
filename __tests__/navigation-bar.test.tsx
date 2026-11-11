@@ -1,3 +1,4 @@
+import { MotionPressable } from '../src/components/Motion';
 import { ClearedEdgesContext } from '../src/hooks/useViewportSafeArea';
 import React from 'react';
 import { StyleSheet } from 'react-native';
@@ -23,11 +24,7 @@ test('tab bar callback is safe outside React rendering and tabs navigate', async
   await act(async () => {
     tree = Renderer.create(element);
   });
-  const tabs = tree.root.findAll(
-    node =>
-      typeof node.props.onPress === 'function' &&
-      node.props.accessibilityRole === 'tab',
-  );
+  const tabs = tree.root.findAllByType(MotionPressable);
   expect(tabs).toHaveLength(5);
   expect(tabs[0].props.accessibilityState.selected).toBe(true);
   await act(async () => {
