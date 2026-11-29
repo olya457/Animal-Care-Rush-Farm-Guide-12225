@@ -16,7 +16,8 @@ import {
 import LinearGradient from 'react-native-linear-gradient';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation, useIsFocused } from '@react-navigation/native';
-import { colors as c } from '../theme';
+import { ScreenBackground } from './ScreenBackground';
+import { colors as c, gradients } from '../theme';
 import { animals } from '../data/catalog';
 import {
   useResponsiveLayout,
@@ -67,11 +68,11 @@ export function Button({
       ) : (
         <View style={s.gradient}>
           <LinearGradient
-            colors={['#3B87FF', '#2560D5']}
+            colors={gradients.button}
             style={StyleSheet.absoluteFill}
             pointerEvents="none"
           />
-          <Text style={s.buttonText}>{title}</Text>
+          <Text style={[s.buttonText, s.primaryButtonText]}>{title}</Text>
         </View>
       )}
     </MotionPressable>
@@ -119,7 +120,7 @@ export function Screen({
     <>
       <View style={s.top}>
         <MotionPressable
-          accessibilityLabel={back ? 'Go back' : 'Animal Care'}
+          accessibilityLabel={back ? 'Go back' : 'FarmCare Companion'}
           onPress={() => back && nav.canGoBack() && nav.goBack()}
           style={s.icon}
         >
@@ -145,56 +146,59 @@ export function Screen({
     </>
   );
   return (
-    <SafeAreaView
-      edges={safeArea.edges(['top', 'left', 'right'])}
-      style={s.screen}
-    >
-      <KeyboardAvoidingView
+    <View style={s.screen}>
+      <ScreenBackground />
+      <SafeAreaView
+        edges={safeArea.edges(['top', 'left', 'right'])}
         style={s.flex}
-        behavior={Platform.OS === 'ios' ? 'padding' : undefined}
       >
-        <ScrollView
-          onLayout={event => setMeasured(event.nativeEvent.layout.width)}
-          keyboardShouldPersistTaps="handled"
-          contentContainerStyle={[
-            s.content,
-            { maxWidth: layout.maxContentWidth, padding: layout.padding },
-          ]}
+        <KeyboardAvoidingView
+          style={s.flex}
+          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
         >
-          {twoColumns ? (
-            <View style={[s.twoColumns, { gap: columnGap }]}>
-              <View style={{ width: firstWidth }}>
-                <View style={s.columnContent}>{header}</View>
+          <ScrollView
+            onLayout={event => setMeasured(event.nativeEvent.layout.width)}
+            keyboardShouldPersistTaps="handled"
+            contentContainerStyle={[
+              s.content,
+              { maxWidth: layout.maxContentWidth, padding: layout.padding },
+            ]}
+          >
+            {twoColumns ? (
+              <View style={[s.twoColumns, { gap: columnGap }]}>
+                <View style={{ width: firstWidth }}>
+                  <View style={s.columnContent}>{header}</View>
+                  <LayoutProvider
+                    value={{ width: firstWidth, height: layout.height }}
+                  >
+                    <View style={s.columnContent}>
+                      {renderItems(items.slice(0, 2))}
+                    </View>
+                  </LayoutProvider>
+                </View>
                 <LayoutProvider
-                  value={{ width: firstWidth, height: layout.height }}
+                  value={{ width: secondWidth, height: layout.height }}
                 >
-                  <View style={s.columnContent}>
-                    {renderItems(items.slice(0, 2))}
+                  <View style={[s.columnContent, { width: secondWidth }]}>
+                    {renderItems(items.slice(2))}
                   </View>
                 </LayoutProvider>
               </View>
-              <LayoutProvider
-                value={{ width: secondWidth, height: layout.height }}
-              >
-                <View style={[s.columnContent, { width: secondWidth }]}>
-                  {renderItems(items.slice(2))}
-                </View>
-              </LayoutProvider>
-            </View>
-          ) : (
-            <>
-              {header}
-              <LayoutProvider
-                value={{ width: contentWidth, height: layout.height }}
-              >
-                {renderItems(items)}
-              </LayoutProvider>
-            </>
-          )}
-          <View style={layout.navigationRail ? s.railBottom : s.bottom} />
-        </ScrollView>
-      </KeyboardAvoidingView>
-    </SafeAreaView>
+            ) : (
+              <>
+                {header}
+                <LayoutProvider
+                  value={{ width: contentWidth, height: layout.height }}
+                >
+                  {renderItems(items)}
+                </LayoutProvider>
+              </>
+            )}
+            <View style={layout.navigationRail ? s.railBottom : s.bottom} />
+          </ScrollView>
+        </KeyboardAvoidingView>
+      </SafeAreaView>
+    </View>
   );
 }
 export function Card({
@@ -211,7 +215,7 @@ export function Row({
   subtitle,
   onPress,
   icon = '◇',
-  tone = c.blue,
+  tone = c.accent,
   image,
 }: {
   title: string;
@@ -449,7 +453,7 @@ export function Progress({ value }: { value: number }) {
         ]}
       >
         <LinearGradient
-          colors={[c.blue, c.pink, c.gold]}
+          colors={[c.accent, c.pink, c.gold]}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 0 }}
           style={s.flex}
@@ -476,7 +480,7 @@ export function Choice({
       onPress={onPress}
       style={[s.choice, selected && s.selected]}
     >
-      <Text style={[s.choiceDot, { color: selected ? c.blue : c.muted }]}>
+      <Text style={[s.choiceDot, { color: selected ? c.accent : c.muted }]}>
         {selected ? '●' : '○'}
       </Text>
       <View style={s.flex}>
@@ -516,7 +520,7 @@ export const s = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  blue: { color: c.blue, fontSize: 24 },
+  blue: { color: c.accent, fontSize: 24 },
   title: {
     color: c.text,
     fontSize: 27,
@@ -556,11 +560,12 @@ export const s = StyleSheet.create({
     justifyContent: 'center',
   },
   buttonText: {
-    color: 'white',
+    color: c.text,
     fontSize: 14,
     fontWeight: '700',
     textAlign: 'center',
   },
+  primaryButtonText: { color: c.buttonText },
   secondary: {
     backgroundColor: c.card,
     borderWidth: 1,
@@ -649,7 +654,7 @@ export const s = StyleSheet.create({
     borderWidth: 1,
     borderColor: c.border,
   },
-  selected: { borderColor: c.blue, backgroundColor: '#183057' },
+  selected: { borderColor: c.accent, backgroundColor: c.selected },
   chipText: { fontSize: 12, color: c.muted },
   chipActive: { color: c.text },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
@@ -660,7 +665,7 @@ export const s = StyleSheet.create({
     borderColor: 'transparent',
     overflow: 'hidden',
   },
-  tileSelected: { borderColor: c.blue },
+  tileSelected: { borderColor: c.accent },
   tileImage: { height: 140, width: '100%' },
   tallTile: { height: 180 },
   tileOverlay: { padding: 12, backgroundColor: c.card },
@@ -693,7 +698,7 @@ export const s = StyleSheet.create({
   railBottom: { height: 16 },
   actions: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   center: { alignItems: 'center', gap: 16, paddingVertical: 36 },
-  largeIcon: { fontSize: 44, color: c.blue },
+  largeIcon: { fontSize: 44, color: c.accent },
   badge: { color: c.gold, fontSize: 11, letterSpacing: 1.5, fontWeight: '700' },
   success: { color: c.green, fontSize: 60 },
 });

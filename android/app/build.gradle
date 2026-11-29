@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.starburst.animalcare.rushfarmguide"
+    namespace "com.coin.strike.farmcare.companion"
     defaultConfig {
-        applicationId "com.starburst.animalcare.rushfarmguide"
+        applicationId "com.coin.strike.farmcare.companion"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

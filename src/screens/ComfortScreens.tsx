@@ -321,8 +321,8 @@ export function ImprovementsScreen({
 const styles = StyleSheet.create({
   plan: {
     borderWidth: 3,
-    borderColor: '#536582',
-    backgroundColor: '#111C2E',
+    borderColor: c.border,
+    backgroundColor: c.background,
     borderRadius: 18,
     padding: 14,
   },
@@ -330,7 +330,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     padding: 10,
     borderBottomWidth: 2,
-    borderColor: c.blue,
+    borderColor: c.accent,
     marginBottom: 14,
   },
   zones: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
@@ -347,10 +347,10 @@ const styles = StyleSheet.create({
     padding: 8,
     gap: 8,
   },
-  active: { borderColor: c.pink, backgroundColor: '#382640' },
+  active: { borderColor: c.pink, backgroundColor: c.selected },
   marker: {
-    color: 'white',
-    backgroundColor: c.blue,
+    color: c.buttonText,
+    backgroundColor: c.accent,
     borderRadius: 12,
     width: 24,
     height: 24,

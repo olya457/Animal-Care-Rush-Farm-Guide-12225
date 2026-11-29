@@ -1,13 +1,20 @@
 export const colors = {
-  background: '#0B1020',
-  card: '#161E32',
-  raised: '#202B44',
-  border: '#2C3854',
-  text: '#F5F7FF',
-  muted: '#A4AEC4',
-  blue: '#3884FF',
-  pink: '#D96CA8',
-  gold: '#E9BD59',
-  green: '#40C89A',
-  red: '#F07186',
+  background: '#081F17',
+  card: '#173B2D',
+  raised: '#214D3A',
+  border: '#3D6650',
+  text: '#F5F8ED',
+  muted: '#BDD0BE',
+  accent: '#A9D888',
+  pink: '#E3B788',
+  gold: '#E9CB7A',
+  green: '#89D4A6',
+  red: '#FF9C91',
+  selected: '#294F36',
+  buttonText: '#102719',
+};
+
+export const gradients = {
+  background: ['#204F38', '#103525', colors.background],
+  button: ['#C0E69D', '#8CC36D'],
 };

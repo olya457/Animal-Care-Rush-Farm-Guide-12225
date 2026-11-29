@@ -83,7 +83,7 @@ function FloatingTabBar({
               navigation.emit({ type: 'tabLongPress', target: route.key })
             }
           >
-            <TabIcon name={route.name} color={focused ? c.blue : '#95A2BA'} />
+            <TabIcon name={route.name} color={focused ? c.accent : c.muted} />
           </MotionPressable>
         );
       })}
@@ -99,8 +99,10 @@ const styles = StyleSheet.create({
     position: 'absolute',
     alignItems: 'center',
     borderRadius: 24,
-    backgroundColor: '#161F33',
-    borderTopWidth: 0,
+    backgroundColor: c.card,
+    borderWidth: 1,
+    borderColor: c.border,
+    borderTopWidth: 1,
     paddingTop: 0,
     paddingBottom: 0,
     paddingHorizontal: 8,

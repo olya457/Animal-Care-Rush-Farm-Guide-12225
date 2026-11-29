@@ -1,3 +1,4 @@
+import { colors as c } from '../theme';
 import React, { useEffect, useRef, useState } from 'react';
 import {
   Animated,
@@ -193,7 +194,7 @@ export function FarmLoader() {
   }, [phase, reduced]);
   return (
     <View accessibilityLabel="Loading farm guide" style={styles.loader}>
-      {['#3884FF', '#D96CA8', '#E9BD59'].map((color, index) => {
+      {[c.accent, c.green, c.gold].map((color, index) => {
         const peak = 0.2 + index * 0.2;
         return (
           <Animated.View
@@ -228,6 +229,6 @@ const styles = StyleSheet.create({
   },
   seed: { width: 8, height: 8, borderRadius: 4 },
   breeze: { flexDirection: 'row', gap: 9, alignItems: 'center' },
-  leaf: { color: '#40C89A', fontSize: 30 },
-  spark: { color: '#E9BD59', fontSize: 18 },
+  leaf: { color: c.green, fontSize: 30 },
+  spark: { color: c.gold, fontSize: 18 },
 });

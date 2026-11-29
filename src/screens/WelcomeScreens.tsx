@@ -11,6 +11,8 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import LinearGradient from 'react-native-linear-gradient';
+import { colors as c } from '../theme';
+import { ScreenBackground } from '../components/ScreenBackground';
 import { assets } from '../data/assets';
 import { Button, s } from '../components/ui';
 import { Reveal, FarmBreeze, FarmLoader } from '../components/Motion';
@@ -27,12 +29,7 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
   return (
     <View style={styles.fill}>
       <ViewportBackdrop>
-        <ImageBackground source={assets.splash} style={styles.fill}>
-          <LinearGradient
-            colors={['#40083EAA', '#27102F80', '#46073EEE']}
-            style={styles.fill}
-          />
-        </ImageBackground>
+        <ScreenBackground />
       </ViewportBackdrop>
       <SafeAreaView edges={safeArea.edges()} style={styles.fill}>
         <ScrollView
@@ -43,7 +40,8 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
         >
           <Reveal style={[styles.logoArea, landscape && styles.landscapeLogo]}>
             <Image
-              source={assets.logo}
+              source={assets.splash}
+              resizeMode="contain"
               style={[
                 s.logo,
                 {
@@ -63,7 +61,7 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
           </Reveal>
           <View style={[styles.splashCopy, landscape && styles.landscapeCopy]}>
             <Text style={[styles.brand, landscape && styles.smallBrand]}>
-              Animal Care Rush{'\n'}Farm
+              FarmCare{'\n'}Companion
             </Text>
             <Text style={styles.tagline}>
               Practical care, right in your pocket.
@@ -110,6 +108,7 @@ export function OnboardingScreen() {
   return (
     <View style={styles.fill}>
       <ViewportBackdrop>
+        <ScreenBackground />
         <ImageBackground
           source={assets.onboarding[index]}
           resizeMode="cover"
@@ -118,8 +117,8 @@ export function OnboardingScreen() {
           <LinearGradient
             colors={
               layout.wide
-                ? ['#0B102000', '#0B102044']
-                : ['#0B102000', '#0B102025', '#0B1020F5', '#0B1020']
+                ? ['#081F1700', '#081F1766']
+                : ['#081F1700', '#10352555', '#103525F5', '#103525']
             }
             locations={layout.wide ? undefined : [0, 0.3, 0.65, 1]}
             style={styles.fill}
@@ -217,12 +216,12 @@ const styles = StyleSheet.create({
   brand: {
     fontSize: 34,
     lineHeight: 39,
-    color: 'white',
+    color: c.text,
     textAlign: 'center',
     fontWeight: '400',
   },
   tagline: {
-    color: '#CBB5CD',
+    color: c.muted,
     fontSize: 15,
     marginTop: 12,
     textAlign: 'center',
@@ -236,7 +235,7 @@ const styles = StyleSheet.create({
     paddingTop: 12,
   },
   skip: {
-    backgroundColor: '#253755CC',
+    backgroundColor: c.card,
     paddingHorizontal: 16,
     paddingVertical: 10,
     borderRadius: 12,
@@ -261,18 +260,18 @@ const styles = StyleSheet.create({
   onboardingTitle: {
     fontSize: 31,
     lineHeight: 35,
-    color: 'white',
+    color: c.text,
     letterSpacing: -1,
     marginTop: 12,
   },
   description: {
     fontSize: 14,
     lineHeight: 22,
-    color: '#AEB5C6',
+    color: c.muted,
     marginTop: 14,
     minHeight: 48,
   },
   dots: { flexDirection: 'row', gap: 5, marginVertical: 24 },
-  dot: { width: 6, height: 6, borderRadius: 4, backgroundColor: '#626D86' },
-  activeDot: { width: 24, backgroundColor: '#3884FF' },
+  dot: { width: 6, height: 6, borderRadius: 4, backgroundColor: c.border },
+  activeDot: { width: 24, backgroundColor: c.accent },
 });

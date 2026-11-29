@@ -1,4 +1,4 @@
-package com.starburst.animalcare.rushfarmguide
+package com.coin.strike.farmcare.companion
 
 import android.os.Bundle
 import com.swmansion.rnscreens.fragment.restoration.RNScreensFragmentFactory

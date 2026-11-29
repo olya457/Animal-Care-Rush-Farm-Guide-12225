@@ -127,7 +127,7 @@ export function AppNavigator() {
           background: c.background,
           card: c.card,
           border: c.border,
-          primary: c.blue,
+          primary: c.accent,
           text: c.text,
         },
       }}

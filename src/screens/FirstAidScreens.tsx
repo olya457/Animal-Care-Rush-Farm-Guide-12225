@@ -384,7 +384,7 @@ export function SettingsScreen() {
           save();
         }}
       />
-      <Accordion title="About Animal Care Rush Farm">
+      <Accordion title="About FarmCare Companion">
         Practical educational care guidance for eight farm animal species. Your
         contacts, notes and checklists are stored on this device.
       </Accordion>

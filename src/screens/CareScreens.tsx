@@ -280,7 +280,7 @@ export function BodyMapScreen({ route }: Props<'BodyMap'>) {
               {
                 left: `${p.x}%`,
                 top: `${p.y}%`,
-                backgroundColor: selected === p.name ? c.pink : c.blue,
+                backgroundColor: selected === p.name ? c.pink : c.accent,
               },
             ]}
           >
@@ -452,6 +452,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  pointText: { color: 'white', fontSize: 11, fontWeight: '700' },
-  more: { color: c.blue, fontSize: 12, padding: 8, textAlign: 'right' },
+  pointText: { color: c.buttonText, fontSize: 11, fontWeight: '700' },
+  more: { color: c.accent, fontSize: 12, padding: 8, textAlign: 'right' },
 });

@@ -6,6 +6,7 @@ import { AppNavigator } from './src/navigation/AppNavigator';
 import { OnboardingScreen, SplashScreen } from './src/screens/WelcomeScreens';
 import { MotionPreferencesProvider } from './src/hooks/useReducedMotion';
 import { AdaptiveViewport } from './src/components/AdaptiveViewport';
+import { ScreenBackground } from './src/components/ScreenBackground';
 import { colors } from './src/theme';
 function AppContent() {
   const [loading, setLoading] = useState(true);
@@ -15,7 +16,8 @@ function AppContent() {
     <SplashScreen onDone={finish} />
   ) : !ready ? (
     <View style={styles.loading}>
-      <ActivityIndicator color={colors.blue} />
+      <ScreenBackground />
+      <ActivityIndicator color={colors.accent} />
     </View>
   ) : state.onboarded ? (
     <AppNavigator />

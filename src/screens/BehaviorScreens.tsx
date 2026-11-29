@@ -271,7 +271,7 @@ export function QuickCheckScreen({ route, navigation }: Props<'QuickCheck'>) {
             <Text
               style={[
                 s.largeIcon,
-                { color: result === 'urgent' ? c.red : c.blue },
+                { color: result === 'urgent' ? c.red : c.accent },
               ]}
             >
               {result === 'urgent' ? '△' : '◎'}
