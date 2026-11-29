@@ -1,4 +1,4 @@
-package com.animalcarerushfarmguide
+package com.starburst.animalcare.rushfarmguide
 
 import android.app.Application
 import com.facebook.react.PackageList
